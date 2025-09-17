@@ -1,0 +1,13 @@
+# 服务端与客户端通信的端口（必须开放）
+bind_port = 7000
+
+# 安全认证令牌（必须与客户端一致，建议用随机字符串，如生成方法：https://tool.lu/password/）
+token = "68f45a24449ef5e46d0d387cfd6f99ff3ce4ab0f19d7ea3f25d88d3b438a8d66"  # 例如：a1b2c3d4e5f67890
+
+# 可选：FRP控制台（用于查看连接状态）
+dashboard_port = 7500
+dashboard_user = "admin"       # 控制台登录用户名
+dashboard_pwd = "admin"  # 自定义密码，例如：admin123456
+
+# 允许客户端映射的端口（与客户端remote_port一致）
+allow_ports = [8080]
